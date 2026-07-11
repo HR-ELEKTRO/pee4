@@ -1,4 +1,5 @@
-# PEE40
+# PEE4 - Project Elektrotechniek 4
 
-Welkom op de publieke repository vaan PEE40! 
-[Klik hier om naar de wiki te gaan.](https://bitbucket.org/HR_ELEKTRO/pee40/wiki/)
+Deze repository is bedoeld voor studenten en docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam en wordt gebruikt om studiemateriaal voor de cursus "PEE4 - Project Elektrotechniek 4" te verspreiden. 
+
+Alle informatie is te vinden op de [Wiki](https://github.com/HR-ELEKTRO/pee4/wiki).
